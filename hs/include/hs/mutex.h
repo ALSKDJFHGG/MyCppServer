@@ -1,10 +1,11 @@
 #ifndef HS_INCLUDE_HS_MUTEX_H
 #define HS_INCLUDE_HS_MUTEX_H
 
-#include <atomic>
-#include <emmintrin.h>
 #include <mutex>
+#include <atomic>
 #include <pthread.h>
+#include <emmintrin.h>
+
 #if defined (__x86_64__) || defined (__i386__)
 #include <immintrin.h>
 #elif defined (__aarch64__) || defined (__arm__)

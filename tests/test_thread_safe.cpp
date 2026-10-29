@@ -1,9 +1,10 @@
-#include <atomic>
-#include <iostream>
 #include <mutex>
-#include <ostream>
+#include <atomic>
 #include <thread>
 #include <vector>
+#include <ostream>
+#include <iostream>
+
 int thread_count{10};
 int N{1000000};
 std::atomic<int> give_me_money{0};

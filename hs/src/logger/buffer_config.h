@@ -2,6 +2,7 @@
 #define  HS_SRC_LOGGER_BUFFER_CONFIG_H
 
 #include <cstddef>
+
 namespace hs::detail {
 
 inline constexpr std::size_t LOG_MESSAGE_INLINE_CAPACITY        = 256;

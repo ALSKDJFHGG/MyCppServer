@@ -1,7 +1,8 @@
-#include <cstdlib>
 #include <limits>
+#include <cstdlib>
 #include <cassert>
-#include <hs/macros.h>
+
+#include "hs/macros.h"
 
 static_assert(sizeof(u8) == 1 && std::is_unsigned_v<u8>);
 static_assert(sizeof(s8) == 1 && std::is_signed_v<s8>);

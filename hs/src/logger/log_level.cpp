@@ -1,8 +1,10 @@
-#include "hs/logger/log_level.h"
-#include <algorithm>
 #include <array>
 #include <cctype>
+#include <algorithm>
 #include <string_view>
+
+#include "hs/logger/log_level.h"
+
 namespace hs {
 
 std::string_view LogLevel::ToString(Level level) noexcept {

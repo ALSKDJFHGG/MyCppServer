@@ -1,9 +1,10 @@
 #ifndef HS_INCLUDE_HS_LOGGER_LOG_LEVEL_H
 #define HS_INCLUDE_HS_LOGGER_LOG_LEVEL_H
 
-#include "hs/export.h"
 #include <cstdint>
 #include <string_view>
+
+#include "hs/export.h"
 
 namespace hs {
 

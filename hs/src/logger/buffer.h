@@ -1,14 +1,15 @@
 #ifndef HS_SRC_LOGGER_BUFFER_H
 #define HS_SRC_LOGGER_BUFFER_H
 
-#include <algorithm>
+#include <ios>
 #include <array>
+#include <vector>
 #include <cstddef>
 #include <cstring>
-#include <ios>
+#include <algorithm>
 #include <streambuf>
 #include <string_view>
-#include <vector>
+
 namespace hs::detail {
 
 template<std::size_t INLINE_CAPACITY>

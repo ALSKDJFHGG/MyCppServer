@@ -1,15 +1,15 @@
+#include <ios>
 #include <array>
 #include <atomic>
 #include <chrono>
+#include <string>
 #include <cstddef>
 #include <cstdint>
 #include <cstdlib>
 #include <iomanip>
-#include <ios>
-#include <iostream>
 #include <ostream>
 #include <sstream>
-#include <string>
+#include <iostream>
 #include <string_view>
 
 #include "logger/buffer.h"

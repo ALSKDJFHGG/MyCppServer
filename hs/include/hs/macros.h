@@ -2,8 +2,8 @@
 #define HS_INCLUDE_HS_MACROS_H
 
 #include <cassert>
-#include <iostream>
 #include <cstdint>
+#include <iostream>
 
 #define HS_ASSERT(x) \
     if (!(x)) [[unlikely]] \

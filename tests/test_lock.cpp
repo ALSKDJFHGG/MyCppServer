@@ -1,17 +1,19 @@
-#include "hs/macros.h"
+#include <ios>
+#include <mutex>
+#include <latch>
 #include <atomic>
 #include <chrono>
+#include <thread>
+#include <vector>
 #include <cstddef>
 #include <cstdlib>
 #include <iomanip>
-#include <ios>
 #include <iostream>
-#include <latch>
-#include <mutex>
-#include <shared_mutex>
 #include <string_view>
-#include <thread>
-#include <vector>
+#include <shared_mutex>
+
+#include "hs/macros.h"
+
 constexpr int RUNS = 7;
 
 u64 g_target = 0;
